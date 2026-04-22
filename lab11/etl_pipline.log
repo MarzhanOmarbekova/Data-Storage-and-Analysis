@@ -1,0 +1,136 @@
+2026-04-15 19:06:02 | INFO     | ETL PIPELINE — START
+2026-04-15 19:06:02 | INFO     | Already in the DB: 0 unique emails
+2026-04-15 19:06:02 | INFO     | EXTRACT - start
+2026-04-15 19:06:02 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 19:06:03 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 19:06:03 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 19:06:03 | INFO     | TRANSFORM - start
+2026-04-15 19:06:03 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 19:06:03 | INFO     | LOAD — start
+2026-04-15 19:06:03 | INFO     | LOAD — 20 new rows inserted (total in DB: 20)
+2026-04-15 19:06:03 | INFO     | CONTROL - updated last_email: zoe.campbell@example.com
+2026-04-15 19:06:03 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 19:07:59 | INFO     | ETL PIPELINE — START
+2026-04-15 19:07:59 | INFO     | Already in the DB: 20 unique emails
+2026-04-15 19:07:59 | INFO     | EXTRACT - start
+2026-04-15 19:07:59 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 19:08:00 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 19:08:00 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 19:08:00 | INFO     | TRANSFORM - start
+2026-04-15 19:08:00 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 19:08:00 | INFO     | LOAD — start
+2026-04-15 19:08:00 | INFO     | LOAD — 20 new rows inserted (total in DB: 40)
+2026-04-15 19:08:00 | INFO     | CONTROL - updated last_email: zlatan.ristovic@example.com
+2026-04-15 19:08:00 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 19:09:10 | INFO     | TRANSFORM - start
+2026-04-15 19:09:10 | INFO     | TRANSFORM — 4 rows after transformation
+2026-04-15 19:09:10 | INFO     | TRANSFORM - start
+2026-04-15 19:09:10 | WARNING  | TRANSFORM - 1 duplicates removed
+2026-04-15 19:09:10 | INFO     | TRANSFORM — 2 rows after transformation
+2026-04-15 19:09:10 | INFO     | TRANSFORM - start
+2026-04-15 19:09:10 | WARNING  | TRANSFORM - removed 1 lines without email
+2026-04-15 19:09:10 | INFO     | TRANSFORM — 1 rows after transformation
+2026-04-15 19:09:10 | INFO     | TRANSFORM - start
+2026-04-15 19:09:10 | WARNING  | TRANSFORM — received an empty DataFrame, skipping
+2026-04-15 19:11:01 | INFO     | ETL PIPELINE — START
+2026-04-15 19:11:01 | INFO     | Already in the DB: 40 unique emails
+2026-04-15 19:11:01 | INFO     | EXTRACT - start
+2026-04-15 19:11:01 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 19:11:02 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 19:11:02 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 19:11:02 | INFO     | TRANSFORM - start
+2026-04-15 19:11:02 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 19:11:02 | INFO     | LOAD — start
+2026-04-15 19:11:02 | INFO     | LOAD — 20 new rows inserted (total in DB: 60)
+2026-04-15 19:11:02 | INFO     | CONTROL - updated last_email: vukasin.miljkovic@example.com
+2026-04-15 19:11:02 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 21:30:00 | INFO     | ETL PIPELINE — START
+2026-04-15 21:30:01 | INFO     | Already in the DB: 60 unique emails
+2026-04-15 21:30:01 | INFO     | EXTRACT - start
+2026-04-15 21:30:01 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 21:30:04 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 21:30:04 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 21:30:04 | INFO     | TRANSFORM - start
+2026-04-15 21:30:04 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 21:30:04 | INFO     | LOAD — start
+2026-04-15 21:30:04 | INFO     | LOAD — 20 new rows inserted (total in DB: 80)
+2026-04-15 21:30:04 | INFO     | CONTROL - updated last_email: thomas.fowler@example.com
+2026-04-15 21:30:04 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 21:40:04 | INFO     | ETL PIPELINE — START
+2026-04-15 21:40:04 | INFO     | Already in the DB: 80 unique emails
+2026-04-15 21:40:04 | INFO     | EXTRACT - start
+2026-04-15 21:40:04 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 21:40:05 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 21:40:05 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 21:40:05 | INFO     | TRANSFORM - start
+2026-04-15 21:40:05 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 21:40:05 | INFO     | LOAD — start
+2026-04-15 21:40:05 | INFO     | LOAD — 20 new rows inserted (total in DB: 100)
+2026-04-15 21:40:05 | INFO     | CONTROL - updated last_email: ursina.berger@example.com
+2026-04-15 21:40:05 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 21:50:05 | INFO     | ETL PIPELINE — START
+2026-04-15 21:50:05 | INFO     | Already in the DB: 100 unique emails
+2026-04-15 21:50:05 | INFO     | EXTRACT - start
+2026-04-15 21:50:05 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 21:50:06 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 21:50:06 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 21:50:06 | INFO     | TRANSFORM - start
+2026-04-15 21:50:06 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 21:50:06 | INFO     | LOAD — start
+2026-04-15 21:50:06 | INFO     | LOAD — 20 new rows inserted (total in DB: 120)
+2026-04-15 21:50:06 | INFO     | CONTROL - updated last_email: yulina.beregulyak@example.com
+2026-04-15 21:50:06 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 22:00:06 | INFO     | ETL PIPELINE — START
+2026-04-15 22:00:06 | INFO     | Already in the DB: 120 unique emails
+2026-04-15 22:00:06 | INFO     | EXTRACT - start
+2026-04-15 22:00:06 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 22:00:08 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 22:00:08 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 22:00:08 | INFO     | TRANSFORM - start
+2026-04-15 22:00:08 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 22:00:08 | INFO     | LOAD — start
+2026-04-15 22:00:08 | INFO     | LOAD — 20 new rows inserted (total in DB: 140)
+2026-04-15 22:00:08 | INFO     | CONTROL - updated last_email: wania.desouza@example.com
+2026-04-15 22:00:08 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-15 22:10:08 | INFO     | ETL PIPELINE — START
+2026-04-15 22:10:08 | INFO     | Already in the DB: 140 unique emails
+2026-04-15 22:10:08 | INFO     | EXTRACT - start
+2026-04-15 22:10:08 | DEBUG    | HTTP GET https://randomuser.me/api/?results=20
+2026-04-15 22:10:09 | INFO     | EXTRACT — got 20 raws from API
+2026-04-15 22:10:09 | INFO     | EXTRACT — 20 new lines after filtering
+2026-04-15 22:10:09 | INFO     | TRANSFORM - start
+2026-04-15 22:10:09 | INFO     | TRANSFORM — 20 rows after transformation
+2026-04-15 22:10:09 | INFO     | LOAD — start
+2026-04-15 22:10:09 | INFO     | LOAD — 20 new rows inserted (total in DB: 160)
+2026-04-15 22:10:09 | INFO     | CONTROL - updated last_email: willow.jones@example.com
+2026-04-15 22:10:09 | INFO     | ETL PIPELINE - SUCCESS. Lines loaded: 20
+2026-04-17 16:35:20 | INFO     | TRANSFORM - start
+2026-04-17 16:35:20 | INFO     | TRANSFORM — 4 rows after transformation
+2026-04-17 16:35:20 | INFO     | TRANSFORM - start
+2026-04-17 16:35:20 | WARNING  | TRANSFORM - 1 duplicates removed
+2026-04-17 16:35:20 | INFO     | TRANSFORM — 2 rows after transformation
+2026-04-17 16:35:20 | INFO     | TRANSFORM - start
+2026-04-17 16:35:20 | WARNING  | TRANSFORM - removed 1 lines without email
+2026-04-17 16:35:20 | INFO     | TRANSFORM — 1 rows after transformation
+2026-04-17 16:35:20 | INFO     | TRANSFORM - start
+2026-04-17 16:35:20 | WARNING  | TRANSFORM — received an empty DataFrame, skipping
+2026-04-17 16:35:58 | INFO     | TRANSFORM - start
+2026-04-17 16:35:58 | INFO     | TRANSFORM — 4 rows after transformation
+2026-04-17 16:35:58 | INFO     | TRANSFORM - start
+2026-04-17 16:35:58 | WARNING  | TRANSFORM - 1 duplicates removed
+2026-04-17 16:35:58 | INFO     | TRANSFORM — 2 rows after transformation
+2026-04-17 16:35:58 | INFO     | TRANSFORM - start
+2026-04-17 16:35:58 | WARNING  | TRANSFORM - removed 1 lines without email
+2026-04-17 16:35:58 | INFO     | TRANSFORM — 1 rows after transformation
+2026-04-17 16:35:58 | INFO     | TRANSFORM - start
+2026-04-17 16:35:58 | WARNING  | TRANSFORM — received an empty DataFrame, skipping
+2026-04-17 16:36:19 | INFO     | TRANSFORM - start
+2026-04-17 16:36:19 | INFO     | TRANSFORM — 4 rows after transformation
+2026-04-17 16:36:19 | INFO     | TRANSFORM - start
+2026-04-17 16:36:19 | WARNING  | TRANSFORM - 1 duplicates removed
+2026-04-17 16:36:19 | INFO     | TRANSFORM — 2 rows after transformation
+2026-04-17 16:36:19 | INFO     | TRANSFORM - start
+2026-04-17 16:36:19 | WARNING  | TRANSFORM - removed 1 lines without email
+2026-04-17 16:36:19 | INFO     | TRANSFORM — 1 rows after transformation
+2026-04-17 16:36:19 | INFO     | TRANSFORM - start
+2026-04-17 16:36:19 | WARNING  | TRANSFORM — received an empty DataFrame, skipping
